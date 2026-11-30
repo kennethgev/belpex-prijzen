@@ -259,3 +259,13 @@ month,product,price_eur_l,price_eur_mwh
 2026-10,verwarming_ge2000,1.5400,154.00
 2026-10,verwarming_lt2000,1.5830,158.30
 2026-10,verwarming_pomp,1.6940,169.40
+2026-11,diesel_verwarming_ge2000,1.4090,140.90
+2026-11,diesel_verwarming_lt2000,1.4520,145.20
+2026-11,verwarming_ge2000,1.3930,139.30
+2026-11,verwarming_lt2000,1.4360,143.60
+2026-11,verwarming_pomp,1.5470,154.70
+2026-12,diesel_verwarming_ge2000,1.3020,130.20
+2026-12,diesel_verwarming_lt2000,1.3450,134.50
+2026-12,verwarming_ge2000,1.3020,130.20
+2026-12,verwarming_lt2000,1.3450,134.50
+2026-12,verwarming_pomp,1.4560,145.60
